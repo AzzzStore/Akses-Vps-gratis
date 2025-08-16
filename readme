@@ -1,0 +1,13 @@
+cara run mudah
+ pkg update
+ pkg upgrade
+
+ nano azascvps.sh (tempel script ke dalam file nanonya)
+ chmod +x azascvps.sh
+
+
+ command runnya
+ bash azascvps.sh
+
+ perhatian dilarang menghapus nama pembuat atau menjual script
+ 
